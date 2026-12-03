@@ -1,0 +1,858 @@
+[
+  {
+    "id": "A",
+    "name": "雞胸瘦牛",
+    "original": {
+      "kcal": 2015,
+      "protein": 132,
+      "carbs": 230,
+      "fat": 66,
+      "fiber": 28
+    },
+    "meals": [
+      {
+        "originalKcal": 526,
+        "items": [
+          {
+            "id": "oats",
+            "g": 50
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "banana",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 598,
+        "items": [
+          {
+            "id": "chicken",
+            "g": 140
+          },
+          {
+            "id": "rice",
+            "g": 220
+          },
+          {
+            "id": "broccoli",
+            "g": 200
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 292,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "apple",
+            "g": 150
+          },
+          {
+            "id": "walnut",
+            "g": 16
+          }
+        ]
+      },
+      {
+        "originalKcal": 600,
+        "items": [
+          {
+            "id": "beef",
+            "g": 120
+          },
+          {
+            "id": "rice",
+            "g": 225
+          },
+          {
+            "id": "bok",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 3
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "name": "地瓜豬里肌",
+    "original": {
+      "kcal": 1974,
+      "protein": 135,
+      "carbs": 225,
+      "fat": 64,
+      "fiber": 43
+    },
+    "meals": [
+      {
+        "originalKcal": 513,
+        "items": [
+          {
+            "id": "bread",
+            "g": 80
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "guava",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 579,
+        "items": [
+          {
+            "id": "pork",
+            "g": 150
+          },
+          {
+            "id": "sweet",
+            "g": 300
+          },
+          {
+            "id": "cabbage",
+            "g": 200
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 296,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "guava",
+            "g": 120
+          },
+          {
+            "id": "walnut",
+            "g": 16
+          }
+        ]
+      },
+      {
+        "originalKcal": 587,
+        "items": [
+          {
+            "id": "chicken",
+            "g": 110
+          },
+          {
+            "id": "potato",
+            "g": 280
+          },
+          {
+            "id": "cabbage",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 8
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "name": "馬鈴薯牛肉鮭魚",
+    "original": {
+      "kcal": 1996,
+      "protein": 132,
+      "carbs": 219,
+      "fat": 69,
+      "fiber": 31
+    },
+    "meals": [
+      {
+        "originalKcal": 509,
+        "items": [
+          {
+            "id": "sweet",
+            "g": 220
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "yogurt",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 591,
+        "items": [
+          {
+            "id": "beef",
+            "g": 140
+          },
+          {
+            "id": "potato",
+            "g": 260
+          },
+          {
+            "id": "onion",
+            "g": 100
+          },
+          {
+            "id": "carrot",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 8
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 290,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "banana",
+            "g": 100
+          },
+          {
+            "id": "walnut",
+            "g": 14
+          }
+        ]
+      },
+      {
+        "originalKcal": 607,
+        "items": [
+          {
+            "id": "salmon",
+            "g": 100
+          },
+          {
+            "id": "quinoa",
+            "g": 200
+          },
+          {
+            "id": "broccoli",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "name": "藜麥雞腿豬里肌",
+    "original": {
+      "kcal": 1972,
+      "protein": 134,
+      "carbs": 221,
+      "fat": 70,
+      "fiber": 36
+    },
+    "meals": [
+      {
+        "originalKcal": 510,
+        "items": [
+          {
+            "id": "corn",
+            "g": 210
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "kiwi",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 585,
+        "items": [
+          {
+            "id": "thigh",
+            "g": 150
+          },
+          {
+            "id": "quinoa",
+            "g": 255
+          },
+          {
+            "id": "zucchini",
+            "g": 200
+          },
+          {
+            "id": "oil",
+            "g": 3
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 293,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "kiwi",
+            "g": 150
+          },
+          {
+            "id": "walnut",
+            "g": 14
+          }
+        ]
+      },
+      {
+        "originalKcal": 585,
+        "items": [
+          {
+            "id": "pork",
+            "g": 120
+          },
+          {
+            "id": "sweet",
+            "g": 260
+          },
+          {
+            "id": "water",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "name": "鱸魚蝦仁",
+    "original": {
+      "kcal": 1970,
+      "protein": 128,
+      "carbs": 234,
+      "fat": 60,
+      "fiber": 33
+    },
+    "meals": [
+      {
+        "originalKcal": 512,
+        "items": [
+          {
+            "id": "potato",
+            "g": 250
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "avocado",
+            "g": 30
+          }
+        ]
+      },
+      {
+        "originalKcal": 599,
+        "items": [
+          {
+            "id": "bass",
+            "g": 160
+          },
+          {
+            "id": "rice",
+            "g": 230
+          },
+          {
+            "id": "leaf",
+            "g": 200
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 291,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "blueberry",
+            "g": 190
+          },
+          {
+            "id": "chia",
+            "g": 15
+          }
+        ]
+      },
+      {
+        "originalKcal": 568,
+        "items": [
+          {
+            "id": "shrimp",
+            "g": 130
+          },
+          {
+            "id": "rice",
+            "g": 200
+          },
+          {
+            "id": "napa",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F",
+    "name": "鮭魚玉米鱸魚",
+    "original": {
+      "kcal": 1995,
+      "protein": 130,
+      "carbs": 231,
+      "fat": 68,
+      "fiber": 36
+    },
+    "meals": [
+      {
+        "originalKcal": 512,
+        "items": [
+          {
+            "id": "oats",
+            "g": 55
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "blueberry",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 599,
+        "items": [
+          {
+            "id": "salmon",
+            "g": 130
+          },
+          {
+            "id": "rice",
+            "g": 210
+          },
+          {
+            "id": "broccoli",
+            "g": 200
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 293,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "apple",
+            "g": 150
+          },
+          {
+            "id": "chia",
+            "g": 15
+          },
+          {
+            "id": "walnut",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 590,
+        "items": [
+          {
+            "id": "bass",
+            "g": 130
+          },
+          {
+            "id": "corn",
+            "g": 270
+          },
+          {
+            "id": "zucchini",
+            "g": 100
+          },
+          {
+            "id": "king",
+            "g": 100
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 7
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G",
+    "name": "蝦仁雞腿",
+    "original": {
+      "kcal": 1983,
+      "protein": 133,
+      "carbs": 230,
+      "fat": 69,
+      "fiber": 40
+    },
+    "meals": [
+      {
+        "originalKcal": 515,
+        "items": [
+          {
+            "id": "quinoa",
+            "g": 180
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "apple",
+            "g": 100
+          }
+        ]
+      },
+      {
+        "originalKcal": 594,
+        "items": [
+          {
+            "id": "shrimp",
+            "g": 150
+          },
+          {
+            "id": "corn",
+            "g": 280
+          },
+          {
+            "id": "beans",
+            "g": 200
+          },
+          {
+            "id": "oil",
+            "g": 15
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 282,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "guava",
+            "g": 100
+          },
+          {
+            "id": "avocado",
+            "g": 65
+          }
+        ]
+      },
+      {
+        "originalKcal": 593,
+        "items": [
+          {
+            "id": "thigh",
+            "g": 130
+          },
+          {
+            "id": "potato",
+            "g": 260
+          },
+          {
+            "id": "beans",
+            "g": 200
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 3
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H",
+    "name": "酪梨雞胸藜麥",
+    "original": {
+      "kcal": 1973,
+      "protein": 134,
+      "carbs": 208,
+      "fat": 69,
+      "fiber": 33
+    },
+    "meals": [
+      {
+        "originalKcal": 509,
+        "items": [
+          {
+            "id": "bread",
+            "g": 90
+          },
+          {
+            "id": "egg",
+            "g": 100
+          },
+          {
+            "id": "milk",
+            "g": 200
+          },
+          {
+            "id": "avocado",
+            "g": 25
+          }
+        ]
+      },
+      {
+        "originalKcal": 586,
+        "items": [
+          {
+            "id": "chicken",
+            "g": 120
+          },
+          {
+            "id": "quinoa",
+            "g": 250
+          },
+          {
+            "id": "king",
+            "g": 100
+          },
+          {
+            "id": "napa",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 290,
+        "items": [
+          {
+            "id": "yogurt",
+            "g": 150
+          },
+          {
+            "id": "banana",
+            "g": 100
+          },
+          {
+            "id": "chia",
+            "g": 12
+          },
+          {
+            "id": "walnut",
+            "g": 5
+          }
+        ]
+      },
+      {
+        "originalKcal": 588,
+        "items": [
+          {
+            "id": "chicken",
+            "g": 110
+          },
+          {
+            "id": "rice",
+            "g": 190
+          },
+          {
+            "id": "cabbage",
+            "g": 100
+          },
+          {
+            "id": "tomato",
+            "g": 100
+          },
+          {
+            "id": "tofu",
+            "g": 100
+          },
+          {
+            "id": "oil",
+            "g": 10
+          },
+          {
+            "id": "soy",
+            "g": 5
+          }
+        ]
+      }
+    ]
+  }
+]

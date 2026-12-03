@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');const dir=path.resolve(__dirname,'../data');const data={};for(const n of ['foods','menus','hpa'])data[n]=JSON.parse(fs.readFileSync(path.join(dir,n+'.json'),'utf8'));fs.writeFileSync(path.join(dir,'seed.js'),'window.SEED='+JSON.stringify(data)+';\n');console.log('seed.js synchronized');
